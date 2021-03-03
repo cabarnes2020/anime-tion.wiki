@@ -1,0 +1,52 @@
+# Users
+    1. Login
+        POST /api/session
+    2. Signup
+        POST /api/signup
+    3. Logout
+        DELETE /api/session
+    4. Get a User
+        GET /api/users/:id
+
+# Anime
+
+    1. Retrieve a anime
+        GET /api/anime/:id
+
+# Vaults
+    1. Retrieve all vaults
+         GET /api/vaults
+    2. Create a vault
+        POST /api/vaults/create
+    3. Delete a vault
+        DELETE /api/vaults/delete
+    4. Add to a vault
+        PUT /api/vaults/:id/add
+    5. Remove from vault
+        DELETE /api/vaults/:id/remove
+    
+
+# Reviews
+
+    1. Create a review
+        POST /api/anime/review
+    2. Delete a review
+        DELETE /api/anime/delete-review
+
+# Likes
+
+    1. Like an anime
+        POST /api/anime/like
+    2. Unlike an anime
+        DELETE /api/anime/like
+
+# Login
+
+    1. Login existing user 
+        POST /api/users/login
+  
+
+# Signup
+
+    1. Signs up new user
+        POST /api/users/signup
