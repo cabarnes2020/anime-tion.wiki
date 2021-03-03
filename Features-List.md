@@ -29,14 +29,6 @@
 ### 6. Likes 
 * Logged in users will be able to use the like feature on an anime's page to signal their fondness of the show.
 * Their will be a div dedicated to showing the most liked anime on the app.
-### 7. Production README
-* Brief explanation of what the app is and does
-* Link to live site
-* Link to wiki docs
-* Discussion of technologies used
-* Discussion of two features that show off developer's technical abilities
-* Discussion of both challenges faced and the solution found to solve them
-* Code snippets to highlight the best code
 
 ***
 
