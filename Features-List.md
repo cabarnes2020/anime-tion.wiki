@@ -14,7 +14,7 @@
 * Application pre-populated with a demo user account
 
 ### 3. Search
-*A user can search for an anime by name or by the production house
+* A user can search for an anime by name or by the production house
 
 ### 4. Reviews
 * Logged in users can write a review
