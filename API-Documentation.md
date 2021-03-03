@@ -32,6 +32,8 @@
         POST /api/anime/review
     2. Delete a review
         DELETE /api/anime/delete-review
+    3. Retrieve reviews 
+        GET /api/reviews
 
 # Likes
 
@@ -39,6 +41,8 @@
         POST /api/anime/like
     2. Unlike an anime
         DELETE /api/anime/like
+    3. Retrieve number of likes
+       GET /api/anime/likes
 
 # Login
 
