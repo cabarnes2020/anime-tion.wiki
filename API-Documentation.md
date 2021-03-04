@@ -15,15 +15,17 @@
 
 # Vaults
     1. Retrieve all vaults
-         GET /api/vaults
-    2. Create a vault
-        POST /api/vaults/create
-    3. Delete a vault
-        DELETE /api/vaults/delete
+         GET /api/vaults/user/:userId
+    2. Retrieve a single vault 
+         GET /api/vaults/:vaultId
+    3. Create a vault
+        POST /api/vaults
+    4. Delete a vault
+        DELETE /api/vaults/:vaultId
     4. Add to a vault
-        PUT /api/vaults/:id/add
-    5. Remove from vault
-        DELETE /api/vaults/:id/remove
+        PUT /api/vaults/:vaultId
+    6. Remove from vault
+        DELETE /api/vaults/:vaultId/anime/:animeId
     
 
 # Reviews
