@@ -31,11 +31,11 @@
 # Reviews
 
     1. Create a review
-        POST /api/anime/review
+        POST /api/anime/reviews
     2. Delete a review
-        DELETE /api/anime/delete-review
-    3. Retrieve reviews 
-        GET /api/reviews
+        DELETE /api/reviews/:reviewId
+    3. Retrieve reviews for an anime
+        GET GET /api/reviews/anime/:animeId
 
 # Likes
 
